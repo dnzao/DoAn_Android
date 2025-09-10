@@ -1,0 +1,14 @@
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="green">#7EC13E</color>
+    <color name="teal_700">#018786</color>
+    <color name="pressed_color">#FFA07A</color>   <!-- Cam nhạt khi nhấn -->
+    <color name="selected_color">#FF4081</color>  <!-- Màu hồng khi chọn -->
+    <color name="hover_color">#DDDDDD</color>     <!-- Xám nhạt khi focus -->
+    <color name="default_color">#FFFFFF</color>   <!-- Màu trắng mặc định -->
+    <color name="pressed_background">#000000</color>
+    <color name="selected_background">#FFE4E1</color>
+    <color name="hover_background">#F0F0F0</color>
+    <color name="selected_background_color">#000000</color>
+</resources>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Quyền truy cập Internet -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.BODY_SENSORS" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_logo"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_logo_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppSucKhoe"
+        tools:targetApi="31">
+
+        <activity android:name=".Activity.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".Activity.RegisterActivity"
+            android:exported="true"/>
+
+        <activity android:name=".Activity.ProfileActivity"
+            android:exported="true"/>
+
+        <activity android:name=".Activity.SleepActivity"
+            android:exported="true"/>
+
+        <activity android:name=".Activity.nutrition.NutritionActivity"
+            android:exported="true"/>
+        <activity android:name=".Activity.nutrition.CaLoNapVaoActivity"
+            android:exported="true"/>
+        <activity android:name=".Activity.challenge.ChallengesActivity"
+            android:exported="true">
+
+        </activity>
+        <activity android:name=".Activity.challenge.ChallengeDetailActivity"
+            android:exported="true"/>
+        <activity android:name=".Activity.workout.LibraryActivity"
+            android:exported="true"/>
+
+        <activity android:name=".Activity.workout.VideoActivity"
+            android:exported="true"/>
+        <activity android:name=".Activity.workout.ExerciseListActivity"
+            android:exported="true"/>
+        <activity android:name=".Activity.workout.FavoriteActivity"
+            android:exported="true"/>
+        <!-- HomeActivity là màn hình chính -->
+        <activity
+            android:name=".Activity.HomeActivity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name=".Activity.Test"
+            android:exported="true">
+
+        </activity>
+
+        <activity android:name=".Activity.challenge.ChallengeTrackingActivity"   android:exported="true"/>
+
+        <receiver android:name=".receiver.SleepReminderReceiver" android:enabled="true" android:exported="false"/>
+
+
+
+
+    </application>
+</manifest>

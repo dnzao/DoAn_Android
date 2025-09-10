@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AppSucKhoe" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Màu nền mặc định cho toàn app -->
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:statusBarColor">@color/green</item>
+
+
+    </style>
+
+    <style name="Theme.AppSucKhoe" parent="Base.Theme.AppSucKhoe" />
+</resources>

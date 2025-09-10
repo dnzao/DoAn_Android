@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Khi nhấn -->
+    <item android:color="@color/white" android:state_pressed="true" />
+    <!-- Khi được chọn -->
+    <item android:color="@color/white" android:state_checked="true" />
+    <!-- Khi focus/hover -->
+    <item android:color="@color/white" android:state_focused="true" />
+    <!-- Mặc định -->
+    <item android:color="@color/black" />
+
+</selector>

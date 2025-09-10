@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Thanh trên cùng -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/tvtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BÀI TẬP"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:layout_margin ="10dp"
+                android:textColor="@color/green"
+                android:gravity="center"
+                android:layout_weight="5"/>
+
+            <ImageView
+                android:id="@+id/btnYeuthich"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:contentDescription="Tài khoản"
+                android:padding="5dp"
+                android:src="@drawable/heart" />
+        </LinearLayout>
+
+        <!-- Nội dung chính -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="8"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    android:layout_margin="10dp"
+                    android:background="@color/green">
+
+                    <ImageView
+                        android:id="@+id/ic_yoga"
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        android:src="@drawable/yoga" />
+
+                    <TextView
+                        android:id="@+id/imageCaption1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Yoga"
+                        android:textSize="16dp"
+                        android:layout_gravity="center"/>
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    android:layout_margin="10dp"
+                    android:background="@color/green">
+
+                    <ImageView
+                        android:id="@+id/ic_cardio"
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        android:src="@drawable/cardio" />
+
+                    <TextView
+                        android:id="@+id/imageCaption2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cardio"
+                        android:textSize="16dp"
+                        android:layout_gravity="center"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    android:layout_margin="10dp"
+                    android:background="@color/green">
+
+                    <ImageView
+                        android:id="@+id/ic_boxing"
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        android:src="@drawable/boxing" />
+
+                    <TextView
+                        android:id="@+id/imageCaption3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Boxing"
+                        android:textSize="16dp"
+                        android:layout_gravity="center"/>
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    android:layout_margin="10dp"
+                    android:background="@color/green">
+
+                    <ImageView
+                        android:id="@+id/ic_run"
+                        android:layout_width="100dp"
+                        android:layout_height="100dp"
+                        android:src="@drawable/run" />
+
+                    <TextView
+                        android:id="@+id/imageCaption4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Chạy"
+                        android:textSize="16dp"
+                        android:layout_gravity="center"/>
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Thanh menu dưới -->
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/bottom_navigation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/green"
+            app:menu="@menu/menu_bottom_nav"
+            app:itemIconTint="@color/selector"
+            app:itemTextColor="@color/selector"
+            app:itemActiveIndicatorStyle="@style/CustomBottomNavActiveIndicator"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

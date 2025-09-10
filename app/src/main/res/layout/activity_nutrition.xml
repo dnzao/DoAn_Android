@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:backgroundTint="@color/white">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+            <TextView
+                android:id="@+id/tvtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DINH DƯỠNG "
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:layout_margin ="10dp"
+                android:textColor="@color/green"
+                android:layout_gravity="center"/>
+            <!--Cân nặng-->
+            <TextView
+                android:id="@+id/tv4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cân nặng: "
+                android:textSize="18dp"
+                android:textStyle="bold"
+                android:layout_marginRight ="10dp"/>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    android:id="@+id/tv9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="- Ban đầu:  "
+                    android:textSize="16dp"
+                    android:layout_marginRight ="10dp"/>
+                <TextView
+                    android:id="@+id/tvCanangBD"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16dp"
+                    android:layout_marginRight ="10dp"
+                    android:text="0" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tv6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="10dp"
+                    android:text="- Mục tiêu: "
+                    android:textSize="16dp" />
+
+                <EditText
+                    android:id="@+id/edCanNangMongMuon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="10dp"
+                    android:hint="0"
+                    android:inputType="numberDecimal"
+                    android:textSize="16dp" />
+
+                <TextView
+                    android:id="@+id/tv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="10dp"
+                    android:text="kg"
+                    android:textSize="16dp" />
+
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    android:id="@+id/tvTh"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Thời hạn:  "
+                    android:textSize="18dp"
+                    android:textStyle="bold"
+                    android:layout_marginRight ="10dp"/>
+                <EditText
+                    android:id="@+id/etThoiHan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:hint="0"
+                    android:inputType="number" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="  ngày "
+                    android:textSize="16dp">
+                </TextView>
+                <Button
+                    android:id="@+id/btnSave"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:backgroundTint="@color/green"
+                    android:gravity="center"
+                    android:minWidth="50dp"
+                    android:minHeight="36dp"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="4dp"
+                    android:text="Lưu"
+                    android:textSize="12sp"
+                    android:layout_marginLeft="50dp"/>
+            </LinearLayout>
+            <!--    Tổng lượng calo tiêu thụ-->
+
+            <TextView
+                android:id="@+id/tv1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lượng calo tiêu thụ: "
+                android:textSize="18dp"
+                android:textStyle="bold"
+                android:layout_marginRight ="10dp"/>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    android:id="@+id/tv5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="- Mục tiêu: "
+                    android:textSize="16dp"
+                    android:layout_marginRight ="10dp" />
+
+                <TextView
+                    android:id="@+id/tvCaloMucTieu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16dp"
+                    android:layout_marginRight ="10dp"
+                    android:text="0" />
+
+            </LinearLayout>
+            <TextView
+                android:id="@+id/tvCaloTieuThuMoiNgay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CaloTieuThuMoiNgay"
+                android:textSize="13dp" />
+
+            <Button
+                android:id="@+id/btnDeXuatBaiTap"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Đề xuất bài tập"
+                android:textSize="12sp"
+                android:paddingVertical="4dp"
+                android:paddingHorizontal="8dp"
+                android:minWidth="60dp"
+                android:minHeight="36dp"
+                android:backgroundTint="@color/green"
+                android:layout_gravity="end"/>
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerViewBaiTap"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/tv10"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="- Đạt được: "
+                android:textSize="16dp"
+                android:layout_marginRight ="10dp"/>
+            <TextView
+                android:id="@+id/tvTotalCalories"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16dp"
+                android:layout_marginRight ="10dp"
+                android:text="0" />
+            <Button
+            android:id="@+id/btnViewDetails"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chi Tiết"
+            android:textSize="12sp"
+            android:paddingVertical="4dp"
+            android:paddingHorizontal="8dp"
+            android:minWidth="60dp"
+            android:minHeight="36dp"
+            android:backgroundTint="@color/green"
+            android:gravity="center"/>
+        </LinearLayout>
+
+            <!--    Tổng lượng calo nạp vào-->
+
+            <TextView
+                android:id="@+id/tv8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lượng calo nạp vào: "
+                android:textSize="18dp"
+                android:textStyle="bold"
+                android:layout_marginRight ="10dp"/>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    android:id="@+id/tv3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="- Mục tiêu: "
+                    android:textSize="16dp"
+                    android:layout_marginRight ="10dp"/>
+                <TextView
+                    android:id="@+id/tvCaloMucTieuNap"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16dp"
+                    android:layout_marginRight ="10dp"
+                    android:text="0" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/tvCaloNapVaoMoiNgay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CaloNapVaoMoiNgay"
+                android:textSize="13dp" />
+
+            <Button
+                android:id="@+id/btnDeXuatMonAn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Đề xuất món ăn"
+                android:textSize="12sp"
+                android:paddingVertical="4dp"
+                android:paddingHorizontal="8dp"
+                android:minWidth="60dp"
+                android:minHeight="36dp"
+                android:backgroundTint="@color/green"
+                android:layout_gravity="end"
+                tools:ignore="DuplicateIds" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerViewMonAn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <TextView
+                    android:id="@+id/tv2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="- Đạt được: "
+                    android:textSize="16dp"
+                    android:layout_marginRight ="10dp"/>
+                <TextView
+                    android:id="@+id/tvTotalCalories2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16dp"
+                    android:layout_marginRight ="10dp"
+                    android:text="0" />
+                <Button
+                    android:id="@+id/btnViewDetails2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Chi Tiết"
+                    android:textSize="12sp"
+                    android:paddingVertical="4dp"
+                    android:paddingHorizontal="8dp"
+                    android:minWidth="60dp"
+                    android:minHeight="36dp"
+                    android:backgroundTint="@color/green"
+                    android:gravity="center"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Thanh điều hướng dưới cùng -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/green"
+        app:menu="@menu/menu_bottom_nav"
+        app:itemIconTint="@color/selector"
+        app:itemTextColor="@color/selector"
+        app:itemActiveIndicatorStyle="@style/CustomBottomNavActiveIndicator"/>
+
+</LinearLayout>

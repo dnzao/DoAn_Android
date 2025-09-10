@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "530721535775",
+    "firebase_url": "https://android-gym-d3f02-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "android-gym-d3f02",
+    "storage_bucket": "android-gym-d3f02.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530721535775:android:456c7fab4bdf1044a3a22a",
+        "android_client_info": {
+          "package_name": "com.example.appsuckhoe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaz_siy-5N5h5k9whxqSHZnFc8HmlCUHU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530721535775:android:88dc64256f2f55aca3a22a",
+        "android_client_info": {
+          "package_name": "com.example.goldengym"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaz_siy-5N5h5k9whxqSHZnFc8HmlCUHU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530721535775:android:22249e15fbafb734a3a22a",
+        "android_client_info": {
+          "package_name": "com.pmai.goldengym"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaz_siy-5N5h5k9whxqSHZnFc8HmlCUHU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

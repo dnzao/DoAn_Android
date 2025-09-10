@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Healthmate</string>
+
+    <string-array name="diet_plan_array">
+        <item>Thuần chay</item>
+        <item>Keto</item>
+        <item>Ăn uống linh hoạt</item>
+        <item>Giảm cân</item>
+    </string-array>
+
+</resources>
